@@ -1,0 +1,622 @@
+NSASA Final Year<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NSASA FYB Portfolio | Sociology Department, Uni Abuja</title>
+    <meta name="description" content="Official Portfolio of the Final Year Brethren (FYB) Sociology Department, University of Abuja.">
+    
+    <!-- Google Fonts for Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- CSS Variables & Reset --- */
+        :root {
+            --primary-color: #0F2C59; /* Navy Blue - Academic/Professional */
+            --secondary-color: #D4AF37; /* Gold - Excellence/Energy */
+            --accent-color: #F8F0E5; /* Off-white background */
+            --text-dark: #1a1a1a;
+            --text-light: #555555;
+            --white: #ffffff;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --radius: 8px;
+            --container-width: 1200px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--accent-color);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif; /* Serif for headings gives a classic academic feel */
+            color: var(--primary-color);
+            line-height: 1.2;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: 0.3s ease;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* --- Utility Classes --- */
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 12px 24px;
+            border-radius: var(--radius);
+            font-weight: 600;
+            border: 2px solid var(--primary-color);
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--primary-color);
+        }
+
+        .btn-secondary {
+            background-color: var(--secondary-color);
+            border-color: var(--secondary-color);
+            color: var(--white);
+        }
+
+        .btn-secondary:hover {
+            background-color: transparent;
+            color: #b5952f;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--secondary-color);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-bottom: 3rem;
+        }
+
+        /* --- Header & Nav --- */
+        header {
+            background-color: var(--white);
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .logo span {
+            color: var(--secondary-color);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            position: relative;
+            height: 85vh;
+            min-height: 500px;
+            background-image: linear-gradient(rgba(15, 44, 89, 0.7), rgba(15, 44, 89, 0.5)), url('https://z-cdn-media.chatglm.cn/files/1869e6e5-56c0-478f-8a55-c4e1639c6d34.jpg?auth_key=1870675826-bb60bb8705a44692a81f3be9d76a0ac7-0-cd2d27b540cd6c5434fcb07631aab4ce');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+        }
+
+        .hero-content h1 {
+            color: var(--white);
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 1.25rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+
+        /* --- Intro Section --- */
+        .intro {
+            padding: 80px 0;
+            background-color: var(--white);
+            text-align: center;
+        }
+
+        .intro p {
+            max-width: 800px;
+            margin: 0 auto;
+            color: var(--text-light);
+            font-size: 1.1rem;
+        }
+
+        /* --- Updates / Info Section --- */
+        .updates {
+            padding: 80px 0;
+            background-color: var(--accent-color);
+        }
+
+        .updates-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .updates-image img {
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+
+        .updates-content h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .updates-content p {
+            margin-bottom: 20px;
+            color: var(--text-light);
+        }
+
+        .highlight-box {
+            background-color: var(--white);
+            padding: 20px;
+            border-left: 4px solid var(--secondary-color);
+            margin: 20px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+            box-shadow: var(--shadow);
+        }
+
+        /* --- Activities Section --- */
+        .activities {
+            padding: 80px 0;
+            background-color: var(--white);
+        }
+
+        .activities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .activity-card {
+            background-color: var(--accent-color);
+            padding: 30px;
+            border-radius: var(--radius);
+            transition: transform 0.3s ease;
+            border-bottom: 3px solid transparent;
+        }
+
+        .activity-card:hover {
+            transform: translateY(-5px);
+            border-bottom: 3px solid var(--secondary-color);
+            box-shadow: var(--shadow);
+        }
+
+        .activity-number {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .activity-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+        }
+
+        .activity-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* --- Pricing Section --- */
+        .pricing {
+            padding: 80px 0;
+            background: linear-gradient(rgba(15, 44, 89, 0.9), rgba(15, 44, 89, 0.9)), url('https://z-cdn-media.chatglm.cn/files/56168608-4163-4215-bcb7-fca0f0f42cd6.jpg?auth_key=1870675826-18a1eb2b4380417e8bb0efe3bd7f24d7-0-a9bff711a86c3d1aa9284c49e5066843');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            color: var(--white);
+        }
+
+        .pricing h2 {
+            color: var(--white);
+        }
+
+        .pricing-card {
+            background-color: var(--white);
+            color: var(--text-dark);
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .price-tag {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .price-features {
+            text-align: left;
+            margin: 20px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .price-features span {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.1rem;
+        }
+
+        .check-icon {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* --- Get Involved Section --- */
+        .involve {
+            padding: 80px 0;
+            background-color: var(--accent-color);
+        }
+
+        .involve-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .involve-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .involve-image {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .involve-image img {
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            width: 100%;
+        }
+
+        .opportunity-card {
+            background: var(--white);
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: var(--radius);
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .opportunity-card h4 {
+            margin-bottom: 10px;
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* --- Contact --- */
+        .contact {
+            padding: 60px 0;
+            background-color: var(--primary-color);
+            color: var(--white);
+            text-align: center;
+        }
+
+        .contact a {
+            color: var(--secondary-color);
+            font-weight: 700;
+            font-size: 1.2rem;
+            border-bottom: 1px dashed var(--secondary-color);
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: #0a1f40;
+            color: #889bb0;
+            padding: 40px 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+
+        .footer-brand {
+            color: var(--white);
+            font-weight: 600;
+        }
+
+        /* --- Mobile Responsive --- */
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+            
+            .nav-links {
+                display: none; /* Simple hiding for static showcase */
+            }
+
+            .updates-grid, .involve-wrapper {
+                grid-template-columns: 1fr;
+                flex-direction: column;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">NSASA <span>FYB</span> Portfolio</div>
+                <div class="nav-links">
+                    <a href="#intro">Home</a>
+                    <a href="#updates">Updates</a>
+                    <a href="#activities">Line-Up</a>
+                    <a href="#involve">Get Involved</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Uni Abuja Sociology FYB</h1>
+            <p>Welcome to the official information hub of the Final Year Brethren. Uniting, empowering, and representing our journey.</p>
+            <a href="#activities" class="btn">View Events</a>
+        </div>
+    </section>
+
+    <!-- Intro Section -->
+    <section id="intro" class="intro">
+        <div class="container">
+            <h2 class="section-title">Welcome Aboard</h2>
+            <p class="section-subtitle">Sociology Department, University of Abuja</p>
+            <p>The FYB is more than an organizing body; it is a platform for leadership, collaboration, academic growth, social engagement, and lasting memories. This website documents our journey, outlines our activities, and provides clear information for every final year student to stay informed and involved.</p>
+        </div>
+    </section>
+
+    <!-- Updates Section -->
+    <section id="updates" class="updates">
+        <div class="container">
+            <div class="updates-grid">
+                <div class="updates-image">
+                    <!-- Image: Two men interacting -->
+                    <img src="https://z-cdn-media.chatglm.cn/files/56168608-4163-4215-bcb7-fca0f0f42cd6.jpg?auth_key=1870675826-18a1eb2b4380417e8bb0efe3bd7f24d7-0-a9bff711a86c3d1aa9284c49e5066843" alt="Discussion and Networking">
+                </div>
+                <div class="updates-content">
+                    <h3>General Information</h3>
+                    <p>Good day everyone. As part of our commitment to transparency and collective participation, a general meeting was held to revisit decisions from the FYB Fitness Day, ensuring all students are aligned with our plans.</p>
+                    
+                    <div class="highlight-box">
+                        <h4>📢 Upcoming Major Activity</h4>
+                        <p><strong>Academic Seminar (Collaboration with Bingham University)</strong></p>
+                        <p>We are collaborating with the Final Year Brethren of Bingham University. Our FYB will organize transportation and provide snacks (Item 7).</p>
+                        <p style="font-size: 0.9rem; color: #666;">*Date to be disclosed. Event tickets estimate: 50 initially.</p>
+                    </div>
+
+                    <p>This seminar is a valuable opportunity to network, exchange ideas, and build connections beyond our institution. Early awareness is key to proper planning.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section id="activities" class="activities">
+        <div class="container">
+            <h2 class="section-title">FYB Activities Line-Up</h2>
+            <p class="section-subtitle">Our Curated Experience</p>
+            
+            <div class="activities-grid">
+                <!-- Item 1 -->
+                <div class="activity-card">
+                    <span class="activity-number">Activity 01</span>
+                    <h3>NSASA FYB Fitness Day</h3>
+                    <p>A refreshing mini workout session aimed at energizing students, promoting physical wellness, and fostering unity among final year Sociology students.</p>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="activity-card">
+                    <span class="activity-number">Activity 02</span>
+                    <h3>Academic Seminar</h3>
+                    <p>Hosted in collaboration with Bingham University’s FYB. Emphasizes intellectual engagement, exposure, and inter-university networking.</p>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="activity-card">
+                    <span class="activity-number">Activity 03</span>
+                    <h3>FYB Week</h3>
+                    <p>A full week dedicated to celebration, engagement, and bonding, featuring various activities that reflect our academic and social identity.</p>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="activity-card">
+                    <span class="activity-number">Activity 04</span>
+                    <h3>FYB Football Match</h3>
+                    <p>A friendly and competitive football match between off-campus students and hostel students, promoting teamwork and sportsmanship.</p>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="activity-card">
+                    <span class="activity-number">Activity 05</span>
+                    <h3>Dinner & Award Night</h3>
+                    <p>A formal evening of dining and recognition, where outstanding individuals are celebrated for their contributions and excellence.</p>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="activity-card">
+                    <span class="activity-number">Activity 06</span>
+                    <h3>FYB Bonfire Night</h3>
+                    <p>A relaxed and memorable night filled with warmth, music, conversations, and shared experiences around a bonfire.</p>
+                </div>
+
+                <!-- Item 7 -->
+                <div class="activity-card">
+                    <span class="activity-number">Activity 07</span>
+                    <h3>Sign-Out Night House Party</h3>
+                    <p>The final celebration to mark the end of our FYB journey—a house party to close the chapter with joy and reflection.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing">
+        <div class="container">
+            <h2 class="section-title">Ticket Coverage</h2>
+            <p class="section-subtitle" style="color: var(--white);">Investment in Experience</p>
+
+            <div class="pricing-card">
+                <span class="price-tag">₦4,000</span>
+                <p>The cost of each FYB event ticket covers essential logistics to ensure comfort and safety for all participants.</p>
+                
+                <div class="price-features">
+                    <span><span class="check-icon">✓</span> Transportation (One or more buses)</span>
+                    <span><span class="check-icon">✓</span> Event Snacks (Item 7)</span>
+                    <span><span class="check-icon">✓</span> Proper Organization & Safety</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get Involved Section -->
+    <section id="involve" class="involve">
+        <div class="container">
+            <div class="involve-wrapper">
+                <div class="involve-text">
+                    <h2 class="section-title" style="text-align: left;">Join The Team</h2>
+                    <p style="margin-bottom: 30px;">To ensure the success of all FYB activities, we are looking for dedicated students to fill key roles.</p>
+
+                    <div class="opportunity-card">
+                        <h4>🤝 Call for Committee Members</h4>
+                        <p>Open to students experienced in event organization. Assist with planning and coordination.</p>
+                        <p style="margin-top: 10px; font-size: 0.9rem; color: var(--secondary-color);">Send a DM to express interest.</p>
+                    </div>
+
+                    <div class="opportunity-card">
+                        <h4>📸 Call for Content Creators</h4>
+                        <p>Expand our media team. Handle coverage, announcements, documentation, and promotional content.</p>
+                        <p style="margin-top: 10px; font-size: 0.9rem; color: var(--secondary-color);">Send a DM to join the team.</p>
+                    </div>
+                </div>
+                
+                <div class="involve-image">
+                    <!-- Image: Three men in suits (Context: Planning/Professionalism) -->
+                    <img src="https://z-cdn-media.chatglm.cn/files/c868639b-b4b3-4410-9ffa-1354f119fe78.jpg?auth_key=1870675826-c1d4debbdec542539bb5550768469778-0-089c52ddc0862fde3715ca61d9f4ea31" alt="FYB Planning Meeting">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 style="color: var(--white); margin-bottom: 20px;">Stay Connected</h2>
+            <p style="margin-bottom: 30px;">For inquiries, participation, or expressions of interest.</p>
+            
+            <a href="https://wa.me/2349018283675" class="btn btn-secondary">WhatsApp Us: +234 901 828 3675</a>
+            
+            <p style="margin-top: 40px; max-width: 800px; margin-left: auto; margin-right: auto; font-style: italic; opacity: 0.8;">
+                "The Sociology FYB is a collective effort built on participation, cooperation, and shared purpose. Let's make this journey meaningful and memorable together."
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-brand">Sociology FYB | University of Abuja</div>
+            <p>Welcome to the Sociology FYB experience.</p>
+            <p style="opacity: 0.6; font-size: 0.8rem;">Created by KudaBest Media. ©️ All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
